@@ -1,64 +1,101 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Accéder à mes liens</title>
+  <title>PrettySoftBaby | Redirecting...</title>
+  <meta name="description" content="Official link portal by PrettySoftBaby. Redirecting to the main profile.">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/891/891462.png">
   <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
     body {
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #ff8ad4, #ffc2e2);
+      margin: 0;
+      height: 100vh;
       display: flex;
+      flex-direction: column;
       justify-content: center;
       align-items: center;
-      height: 100vh;
-      margin: 0;
-    }
-    .box {
-      background: white;
-      padding: 35px;
-      border-radius: 16px;
-      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
       text-align: center;
-      max-width: 420px;
-      animation: fadeIn 1s ease-in-out;
+      overflow: hidden;
+      background: linear-gradient(270deg, #ff9ce3, #ff69b4, #ffc1e3);
+      background-size: 600% 600%;
+      animation: gradientAnimation 10s ease infinite;
     }
+
+    @keyframes gradientAnimation {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
     h1 {
-      font-size: 24px;
-      margin-bottom: 15px;
-      color: #333;
+      font-size: 2.5em;
+      margin-bottom: 0.3em;
+      font-weight: 600;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.2);
     }
+
     p {
-      font-size: 16px;
-      color: #555;
-      margin-bottom: 25px;
+      font-size: 1.1em;
+      opacity: 0.9;
+      margin-bottom: 40px;
     }
-    a {
-      display: inline-block;
-      padding: 15px 30px;
-      background: #ff4da6;
-      color: white;
-      font-size: 20px;
-      font-weight: bold;
+
+    .loader {
+      border: 6px solid #ffe0f0;
+      border-top: 6px solid #fff;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+      margin-bottom: 30px;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    a.button {
+      background: #fff;
+      color: #ff69b4;
       text-decoration: none;
-      border-radius: 10px;
-      transition: transform 0.2s, background 0.3s;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 1.1em;
+      box-shadow: 0 6px 15px rgba(255,105,180,0.4);
+      transition: all 0.3s ease;
     }
-    a:hover {
-      background: #e60073;
-      transform: scale(1.05);
+
+    a.button:hover {
+      background: #ffe0f0;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px rgba(255,105,180,0.5);
     }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-20px); }
-      to { opacity: 1; transform: translateY(0); }
+
+    footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      opacity: 0.8;
     }
   </style>
+  <script>
+    // Ultra fast redirect after 1 second
+    setTimeout(() => {
+      window.location.href = "https://meallmylinks.com/29";
+    }, 1000);
+  </script>
 </head>
 <body>
-  <div class="box">
-    <h1>Bienvenue 👋</h1>
-    <p>Appuie ci-dessous pour continuer :</p>
-    <a href="https://meallmylinks.com/29" target="_blank">CLICK HERE 😩🥵👅🍑</a>
-  </div>
+  <h1>Welcome to PrettySoftBaby 💖</h1>
+  <p>Redirecting to the official PrettySoftBaby profile...</p>
+  <div class="loader"></div>
+  <a class="button" href="https://meallmylinks.com/29">Go now</a>
+  <footer>© 2025 PrettySoftBaby | All rights reserved</footer>
 </body>
 </html>
